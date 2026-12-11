@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these SHA-1 Boolean circuits, please cite this release."
+title: "SHA-1 Boolean Circuits: 53,309 Gates (10,552 ANDs) and AND-Depth 504"
+authors:
+  - name: "VerifyHash"
+version: "1.0.0"
+date-released: "2026-12-11"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/sha1-boolean-circuits"

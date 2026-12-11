@@ -1,0 +1,20 @@
+{
+  "title": "SHA-1 Boolean Circuits: 53,309 Gates (10,552 ANDs) and AND-Depth 504",
+  "upload_type": "software",
+  "description": "<p>Six verified FIPS 180-4 SHA-1 compression Boolean circuits strictly over {AND, XOR, XNOR} (zero NOT gates, zero dead gates), covering both fixed-IV (512-in) and variable-IV (672-in) variants: 53,309 gates (10,552 ANDs, 0 NOT \u2014 803 fewer ANDs than the ~11,355-AND ZKBoo USENIX Security 2016 decomposition, and 26,748 fewer ANDs than 2012 Bristol sha-1.txt), variable-IV 10,953 ANDs (-402 vs ZKBoo), Brent-Kung (AD=659), and pipelined Sklansky (AD=504, GD=997). No claim of proven global lower-bound optimality is made.</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "SHA-1",
+    "FIPS 180-4",
+    "Boolean circuit",
+    "multiplicative complexity",
+    "AND-depth",
+    "MPC"
+  ],
+  "version": "1.0.0"
+}
